@@ -1,0 +1,23 @@
+{
+  "name": "repo13",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IMIXER585/repo13.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IMIXER585/repo13/issues"
+  },
+  "homepage": "https://github.com/IMIXER585/repo13#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
